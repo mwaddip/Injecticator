@@ -3,7 +3,7 @@
 // @namespace    https://example.local/
 // @version      0.1.0
 // @description  Auto-inject default indicators into TradingView widgets (Proof of Concept).
-// @match        *://*/*
+// @match        https://app.pear.garden/*
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
